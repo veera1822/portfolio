@@ -1,0 +1,630 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAILA VEERA SWAMY | Electrical Testing Engineer</title>
+
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui"] },
+          colors: {
+            ink: {
+              950: "#061226",  /* deep navy */
+              900: "#081a34",
+              800: "#0b2347",
+            },
+            slateish: {
+              50: "#f7f9fc",
+              100: "#eef2f7",
+              200: "#d9e2ef",
+              300: "#b9c7dd",
+              600: "#4b607c",
+              700: "#364a63",
+              800: "#26364c",
+            },
+            electric: {
+              500: "#2F7BFF",
+              600: "#1F66F0",
+              700: "#1857D2",
+            }
+          },
+          boxShadow: {
+            glow: "0 0 0 1px rgba(47,123,255,.25), 0 18px 45px rgba(6,18,38,.35)",
+            soft: "0 12px 30px rgba(6,18,38,.25)",
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    /* nice scroll offset for sticky nav */
+    section { scroll-margin-top: 90px; }
+  </style>
+</head>
+
+<body class="font-sans bg-ink-950 text-slateish-100 antialiased">
+  <!-- Top gradient backdrop -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0">
+    <div class="absolute -top-24 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-electric-500/10 blur-3xl"></div>
+    <div class="absolute top-[260px] right-[-120px] h-[420px] w-[520px] rounded-full bg-white/5 blur-3xl"></div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-ink-950/60 bg-ink-950/80 border-b border-white/10">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#home" class="group inline-flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 group-hover:ring-electric-500/50 transition">
+            <svg class="h-5 w-5 text-electric-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          </span>
+          <span class="text-sm sm:text-base font-semibold tracking-wide">
+            PAILA <span class="text-electric-500">VEERA SWAMY</span>
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-1 text-sm">
+          <a class="px-3 py-2 rounded-lg text-slateish-200 hover:text-white hover:bg-white/5 transition" href="#home">Home</a>
+          <a class="px-3 py-2 rounded-lg text-slateish-200 hover:text-white hover:bg-white/5 transition" href="#experience">Experience</a>
+          <a class="px-3 py-2 rounded-lg text-slateish-200 hover:text-white hover:bg-white/5 transition" href="#projects">Projects</a>
+          <a class="px-3 py-2 rounded-lg text-slateish-200 hover:text-white hover:bg-white/5 transition" href="#education">Education</a>
+          <a class="px-3 py-2 rounded-lg text-slateish-200 hover:text-white hover:bg-white/5 transition" href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact"
+           class="hidden sm:inline-flex items-center gap-2 rounded-lg bg-electric-600 px-4 py-2 text-sm font-semibold text-white shadow-glow hover:bg-electric-500 transition">
+          Contact
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13" />
+            <path d="M22 2L15 22 11 13 2 9 22 2z" />
+          </svg>
+        </a>
+
+        <!-- Mobile quick link -->
+        <a href="#contact" class="sm:hidden inline-flex items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10 px-3 py-2 hover:ring-electric-500/50 transition">
+          <span class="text-sm font-semibold">Contact</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative">
+    <!-- HERO -->
+    <section id="home" class="pt-14 sm:pt-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7">
+            <p class="inline-flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 text-xs sm:text-sm text-slateish-200 ring-1 ring-white/10">
+              <span class="h-2 w-2 rounded-full bg-electric-500"></span>
+              Electrical Testing Engineer • High-voltage rotating machines
+            </p>
+
+            <h1 class="mt-5 text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
+              PAILA VEERA SWAMY
+            </h1>
+
+            <h2 class="mt-4 text-lg sm:text-2xl font-semibold text-slateish-200">
+              Electrical Testing Engineer
+            </h2>
+
+            <p class="mt-4 text-slateish-200 leading-relaxed max-w-2xl">
+              Dedicated professional specializing in high-voltage rotating machines, power plant equipment,
+              and generator insulation diagnostics.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-3">
+              <a href="#projects"
+                 class="group inline-flex items-center justify-center rounded-xl bg-electric-600 px-5 py-3 text-sm font-semibold text-white shadow-glow hover:bg-electric-500 transition">
+                Explore My Work
+                <span class="ml-2 inline-block group-hover:translate-x-0.5 transition-transform">→</span>
+              </a>
+
+              <a href="#contact"
+                 class="inline-flex items-center justify-center rounded-xl bg-white/5 px-5 py-3 text-sm font-semibold text-white ring-1 ring-white/10 hover:ring-electric-500/50 hover:bg-white/10 transition">
+                Contact Me
+              </a>
+            </div>
+
+            <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div class="rounded-xl bg-white/5 ring-1 ring-white/10 p-4 hover:ring-electric-500/40 transition">
+                <p class="text-xs text-slateish-300">Focus</p>
+                <p class="mt-1 font-semibold text-white">HV Diagnostics</p>
+              </div>
+              <div class="rounded-xl bg-white/5 ring-1 ring-white/10 p-4 hover:ring-electric-500/40 transition">
+                <p class="text-xs text-slateish-300">Standards</p>
+                <p class="mt-1 font-semibold text-white">IEC / IEEE</p>
+              </div>
+              <div class="rounded-xl bg-white/5 ring-1 ring-white/10 p-4 hover:ring-electric-500/40 transition">
+                <p class="text-xs text-slateish-300">Tools</p>
+                <p class="mt-1 font-semibold text-white">Data Analytics</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-gradient-to-b from-white/8 to-white/3 ring-1 ring-white/10 p-6 shadow-soft">
+              <div class="flex items-start justify-between">
+                <div>
+                  <p class="text-xs text-slateish-300">Profile Summary</p>
+                  <p class="mt-2 text-white font-semibold">High-voltage testing & insulation diagnostics</p>
+                </div>
+                <div class="rounded-xl bg-electric-500/15 ring-1 ring-electric-500/25 p-3">
+                  <svg class="h-6 w-6 text-electric-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2v6" />
+                    <path d="M12 16v6" />
+                    <path d="M4.93 4.93l4.24 4.24" />
+                    <path d="M14.83 14.83l4.24 4.24" />
+                    <path d="M2 12h6" />
+                    <path d="M16 12h6" />
+                    <path d="M4.93 19.07l4.24-4.24" />
+                    <path d="M14.83 9.17l4.24-4.24" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="mt-6 space-y-4">
+                <div class="rounded-xl bg-ink-900/40 ring-1 ring-white/10 p-4">
+                  <p class="text-sm font-semibold text-white">Core Areas</p>
+                  <ul class="mt-2 text-sm text-slateish-200 space-y-1 list-disc list-inside">
+                    <li>Rotating machines testing</li>
+                    <li>Generator insulation analysis</li>
+                    <li>Power plant equipment validation</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-xl bg-ink-900/40 ring-1 ring-white/10 p-4">
+                  <p class="text-sm font-semibold text-white">Location</p>
+                  <p class="mt-1 text-sm text-slateish-200">
+                    Mulapeta, Polaki, Srikakulam, AP-532430
+                  </p>
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                  <a class="inline-flex items-center gap-2 rounded-lg bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10 hover:ring-electric-500/50 hover:bg-white/10 transition"
+                     href="mailto:pailaveera123@gmail.com">
+                    <span class="text-slateish-200">Email</span>
+                    <span class="text-white font-semibold">pailaveera123@gmail.com</span>
+                  </a>
+                  <a class="inline-flex items-center gap-2 rounded-lg bg-white/5 px-3 py-2 text-sm ring-1 ring-white/10 hover:ring-electric-500/50 hover:bg-white/10 transition"
+                     href="tel:+919346693081">
+                    <span class="text-slateish-200">Phone</span>
+                    <span class="text-white font-semibold">+91 9346693081</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="pt-16 sm:pt-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-bold text-white">About Me</h3>
+            <p class="mt-2 text-slateish-200 max-w-3xl">
+              Seeking a career in a challenging, growth-oriented organization to effectively use my technical skills,
+              excel as a professional, and achieve greater heights.
+            </p>
+          </div>
+          <div class="hidden lg:block text-right">
+            <p class="text-xs text-slateish-300">Focus</p>
+            <p class="text-sm font-semibold text-white">Reliability • Safety • Standards</p>
+          </div>
+        </div>
+
+        <div class="mt-8 rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+          <p class="text-sm font-semibold text-white">Strengths</p>
+          <div class="mt-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+            <!-- Badge component -->
+            <span class="select-none inline-flex items-center justify-center rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-3 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">
+              Proactive
+            </span>
+            <span class="select-none inline-flex items-center justify-center rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-3 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">
+              Positive Thinker
+            </span>
+            <span class="select-none inline-flex items-center justify-center rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-3 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">
+              Collaborative Team Player
+            </span>
+            <span class="select-none inline-flex items-center justify-center rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-3 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">
+              Fast Learner
+            </span>
+            <span class="select-none inline-flex items-center justify-center rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-3 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">
+              Strong Communicator
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="pt-16 sm:pt-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-bold text-white">Professional Experience</h3>
+            <p class="mt-2 text-slateish-200 max-w-3xl">
+              Hands-on experience in diagnostics, insulation testing, system validation, and standards-based QA.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 grid lg:grid-cols-12 gap-6">
+          <!-- Timeline rail -->
+          <div class="hidden lg:block lg:col-span-2">
+            <div class="h-full rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+              <div class="relative h-full">
+                <div class="absolute left-2 top-2 bottom-2 w-px bg-white/10"></div>
+                <div class="flex items-center gap-3">
+                  <span class="h-4 w-4 rounded-full bg-electric-500 shadow-glow"></span>
+                  <p class="text-sm font-semibold text-white">Now</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience card -->
+          <div class="lg:col-span-10">
+            <article class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 sm:p-7 hover:ring-electric-500/40 hover:bg-white/[0.07] transition shadow-soft">
+              <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
+                <div>
+                  <h4 class="text-lg sm:text-xl font-bold text-white">
+                    Electrical Testing Engineer | <span class="text-electric-500">Power Test Asia Pvt. Ltd.</span>
+                  </h4>
+                  <p class="mt-1 text-sm text-slateish-300">Duration: 9 Months</p>
+                </div>
+
+                <div class="inline-flex items-center gap-2 rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-3 py-2 text-xs text-slateish-200">
+                  <span class="h-2 w-2 rounded-full bg-electric-500"></span>
+                  High Voltage • Rotating Machines
+                </div>
+              </div>
+
+              <div class="mt-6 grid sm:grid-cols-2 gap-4">
+                <div class="rounded-xl bg-ink-900/35 ring-1 ring-white/10 p-4">
+                  <p class="text-sm font-semibold text-white">Machine Diagnostics</p>
+                  <ul class="mt-2 text-sm text-slateish-200 space-y-1 list-disc list-inside">
+                    <li>ELCID</li>
+                    <li>RSO/RITSD</li>
+                    <li>AC Impedance</li>
+                    <li>Pole Balance</li>
+                    <li>Wedge Deflection</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-xl bg-ink-900/35 ring-1 ring-white/10 p-4">
+                  <p class="text-sm font-semibold text-white">Insulation & High Voltage</p>
+                  <ul class="mt-2 text-sm text-slateish-200 space-y-1 list-disc list-inside">
+                    <li>Tan Delta</li>
+                    <li>Partial Discharge</li>
+                    <li>IR/PI</li>
+                    <li>PDC Analysis</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-xl bg-ink-900/35 ring-1 ring-white/10 p-4">
+                  <p class="text-sm font-semibold text-white">System Validation</p>
+                  <ul class="mt-2 text-sm text-slateish-200 space-y-1 list-disc list-inside">
+                    <li>Exciter & PMG Testing</li>
+                    <li>Rated Core Flux</li>
+                    <li>Water Flow</li>
+                    <li>Boroscopic Inspection</li>
+                  </ul>
+                </div>
+
+                <div class="rounded-xl bg-ink-900/35 ring-1 ring-white/10 p-4">
+                  <p class="text-sm font-semibold text-white">Quality Assurance</p>
+                  <ul class="mt-2 text-sm text-slateish-200 space-y-1 list-disc list-inside">
+                    <li>Type & Routine Testing</li>
+                    <li>Standards Compliance (IEC/IEEE)</li>
+                    <li>Data Analytics</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Internships -->
+        <div class="mt-12">
+          <h4 class="text-xl font-bold text-white">Internships</h4>
+          <div class="mt-5 grid md:grid-cols-2 gap-6">
+            <div class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 hover:ring-electric-500/40 hover:bg-white/[0.07] transition">
+              <p class="text-xs text-slateish-300">Internship</p>
+              <p class="mt-2 text-lg font-semibold text-white">APEPDCL (33/11kV Substation)</p>
+              <p class="mt-1 text-sm text-slateish-200">Duration: 6 Months</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Substation</span>
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Operations</span>
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Safety</span>
+              </div>
+            </div>
+
+            <div class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 hover:ring-electric-500/40 hover:bg-white/[0.07] transition">
+              <p class="text-xs text-slateish-300">Internship</p>
+              <p class="mt-2 text-lg font-semibold text-white">Solar PV Plant Design (Long-term)</p>
+              <p class="mt-1 text-sm text-slateish-200">Duration: 240 hours</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">PV Design</span>
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Sizing</span>
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Efficiency</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="pt-16 sm:pt-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-bold text-white">Projects</h3>
+            <p class="mt-2 text-slateish-200 max-w-3xl">
+              Selected engineering project demonstrating control systems, sensing, and efficient actuation.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 grid lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-7">
+            <article class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 sm:p-7 hover:ring-electric-500/40 hover:bg-white/[0.07] transition shadow-soft">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-xs text-slateish-300">Project</p>
+                  <h4 class="mt-2 text-xl font-bold text-white">
+                    Intelligent Ambient Temperature and Humidity-Regulated Fan System
+                  </h4>
+                </div>
+                <div class="rounded-xl bg-electric-500/15 ring-1 ring-electric-500/25 p-3">
+                  <svg class="h-6 w-6 text-electric-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2a10 10 0 0 0-7.07 17.07"/>
+                    <path d="M12 2a10 10 0 0 1 7.07 17.07"/>
+                    <path d="M12 12l5-3"/>
+                    <path d="M12 12l-4 6"/>
+                    <path d="M12 12l-6-2"/>
+                  </svg>
+                </div>
+              </div>
+
+              <p class="mt-5 text-slateish-200 leading-relaxed">
+                Designed a system to optimize environmental comfort by dynamically adjusting fan speed in response
+                to ambient conditions. Integrated a microcontroller with temperature/humidity sensors and a brushless
+                DC fan for efficient, silent operation suited for residential and commercial use.
+              </p>
+
+              <div class="mt-6 flex flex-wrap gap-2">
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Microcontroller</span>
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Sensors</span>
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">BLDC Fan</span>
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Control Logic</span>
+                <span class="rounded-lg bg-ink-900/40 ring-1 ring-white/10 px-3 py-1 text-xs text-slateish-100 hover:ring-electric-500/50 transition">Efficiency</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+              <p class="text-sm font-semibold text-white">Highlights</p>
+              <ul class="mt-4 space-y-3 text-sm text-slateish-200">
+                <li class="flex gap-3">
+                  <span class="mt-1 h-2 w-2 rounded-full bg-electric-500"></span>
+                  Dynamic speed control based on ambient temperature & humidity
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 h-2 w-2 rounded-full bg-electric-500"></span>
+                  Efficient and silent BLDC operation for practical use cases
+                </li>
+                <li class="flex gap-3">
+                  <span class="mt-1 h-2 w-2 rounded-full bg-electric-500"></span>
+                  Designed for residential and commercial environments
+                </li>
+              </ul>
+
+              <div class="mt-6 rounded-xl bg-ink-900/35 ring-1 ring-white/10 p-4">
+                <p class="text-xs text-slateish-300">Note</p>
+                <p class="mt-1 text-sm text-slateish-200">
+                  Add a GitHub/demo link here if you want to showcase code or documentation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="pt-16 sm:pt-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div>
+          <h3 class="text-2xl sm:text-3xl font-bold text-white">Education</h3>
+          <p class="mt-2 text-slateish-200 max-w-3xl">
+            Academic background in Electrical & Electronics with strong performance and consistent progress.
+          </p>
+        </div>
+
+        <div class="mt-10 space-y-4">
+          <div class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 hover:ring-electric-500/40 hover:bg-white/[0.07] transition">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <p class="text-lg font-semibold text-white">B.Tech (Electrical & Electronics)</p>
+              <p class="text-sm text-slateish-200">7.2 GPA</p>
+            </div>
+            <p class="mt-2 text-sm text-slateish-300">JNTUGV, Vizianagaram • 2021–2024</p>
+          </div>
+
+          <div class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 hover:ring-electric-500/40 hover:bg-white/[0.07] transition">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <p class="text-lg font-semibold text-white">Diploma (Electrical & Electronics)</p>
+              <p class="text-sm text-slateish-200">74.4%</p>
+            </div>
+            <p class="mt-2 text-sm text-slateish-300">SBTET, Aditya Institute of Technology • 2018–2021</p>
+          </div>
+
+          <div class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 hover:ring-electric-500/40 hover:bg-white/[0.07] transition">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <p class="text-lg font-semibold text-white">Secondary Education</p>
+              <p class="text-sm text-slateish-200">9.3 GPA</p>
+            </div>
+            <p class="mt-2 text-sm text-slateish-300">Prathiba School, Srikakulam • 2017–2018</p>
+          </div>
+        </div>
+
+        <!-- Skills & Interests -->
+        <div class="mt-12 grid lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-8 rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+            <h4 class="text-xl font-bold text-white">Skills</h4>
+            <p class="mt-2 text-slateish-200 text-sm">Technical skill set (tag format) with interactive hover states.</p>
+
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-4 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">MS Office</span>
+              <span class="rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-4 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">Power Systems</span>
+              <span class="rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-4 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">Machine Components</span>
+              <span class="rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-4 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">Hybrid Electric Vehicles</span>
+              <span class="rounded-xl bg-ink-900/40 ring-1 ring-white/10 px-4 py-2 text-sm text-slateish-100 hover:ring-electric-500/50 hover:bg-white/10 transition">IoT</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
+            <h4 class="text-xl font-bold text-white">Interests</h4>
+            <p class="mt-4 text-sm text-slateish-200">Hobbies</p>
+            <div class="mt-3 space-y-2">
+              <div class="rounded-xl bg-ink-900/35 ring-1 ring-white/10 p-4 hover:ring-electric-500/40 transition">
+                <p class="font-semibold text-white">Reading Books</p>
+              </div>
+              <div class="rounded-xl bg-ink-900/35 ring-1 ring-white/10 p-4 hover:ring-electric-500/40 transition">
+                <p class="font-semibold text-white">Cooking</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="pt-16 sm:pt-24 pb-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5">
+            <h3 class="text-2xl sm:text-3xl font-bold text-white">Contact</h3>
+            <p class="mt-2 text-slateish-200">
+              Let’s connect for opportunities in testing, diagnostics, and power systems engineering.
+            </p>
+
+            <div class="mt-6 space-y-4">
+              <a class="block rounded-2xl bg-white/5 ring-1 ring-white/10 p-5 hover:ring-electric-500/40 hover:bg-white/[0.07] transition"
+                 href="mailto:pailaveera123@gmail.com">
+                <p class="text-xs text-slateish-300">Email</p>
+                <p class="mt-1 text-white font-semibold">pailaveera123@gmail.com</p>
+              </a>
+
+              <a class="block rounded-2xl bg-white/5 ring-1 ring-white/10 p-5 hover:ring-electric-500/40 hover:bg-white/[0.07] transition"
+                 href="tel:+919346693081">
+                <p class="text-xs text-slateish-300">Phone</p>
+                <p class="mt-1 text-white font-semibold">+91 9346693081</p>
+              </a>
+
+              <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-5">
+                <p class="text-xs text-slateish-300">Location</p>
+                <p class="mt-1 text-white font-semibold">Mulapeta, Polaki, Srikakulam, AP-532430</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Placeholder form -->
+          <div class="lg:col-span-7">
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 sm:p-7 shadow-soft">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <h4 class="text-xl font-bold text-white">Send a Message</h4>
+                  <p class="mt-2 text-sm text-slateish-200">
+                    Placeholder contact form (connect to Formspree / backend later).
+                  </p>
+                </div>
+                <div class="rounded-xl bg-electric-500/15 ring-1 ring-electric-500/25 p-3">
+                  <svg class="h-6 w-6 text-electric-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 2L11 13" />
+                    <path d="M22 2L15 22 11 13 2 9 22 2z" />
+                  </svg>
+                </div>
+              </div>
+
+              <form class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4" onsubmit="event.preventDefault(); alert('Thanks! This is a placeholder form.');">
+                <div class="sm:col-span-1">
+                  <label class="block text-xs text-slateish-300 mb-2" for="name">Name</label>
+                  <input id="name" type="text" placeholder="Your name"
+                    class="w-full rounded-xl bg-ink-900/40 text-white placeholder:text-slateish-600 ring-1 ring-white/10 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-electric-500/70 transition" />
+                </div>
+
+                <div class="sm:col-span-1">
+                  <label class="block text-xs text-slateish-300 mb-2" for="email">Email</label>
+                  <input id="email" type="email" placeholder="you@example.com"
+                    class="w-full rounded-xl bg-ink-900/40 text-white placeholder:text-slateish-600 ring-1 ring-white/10 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-electric-500/70 transition" />
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label class="block text-xs text-slateish-300 mb-2" for="message">Message</label>
+                  <textarea id="message" rows="5" placeholder="Write your message..."
+                    class="w-full rounded-xl bg-ink-900/40 text-white placeholder:text-slateish-600 ring-1 ring-white/10 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-electric-500/70 transition"></textarea>
+                </div>
+
+                <div class="sm:col-span-2 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+                  <p class="text-xs text-slateish-300">
+                    Tip: connect this form to a backend later (Formspree, Netlify Forms, etc.).
+                  </p>
+                  <button type="submit"
+                    class="inline-flex items-center justify-center rounded-xl bg-electric-600 px-5 py-3 text-sm font-semibold text-white shadow-glow hover:bg-electric-500 transition">
+                    Send Message
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-12 border-t border-white/10 pt-8">
+          <div class="flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
+            <p class="text-sm text-slateish-300">
+              © <span id="year"></span> PAILA VEERA SWAMY • Electrical Testing Engineer
+            </p>
+
+            <div class="flex items-center gap-2 text-sm">
+              <a href="#home" class="rounded-lg px-3 py-2 bg-white/5 ring-1 ring-white/10 hover:ring-electric-500/50 hover:bg-white/10 transition">
+                Back to top ↑
+              </a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+```
